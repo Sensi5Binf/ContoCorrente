@@ -1,4 +1,4 @@
-public class Correntista extends Thread {
+public class Correntista extends Thread { 
     private String nome;
     private ContoCorrente conto;
     private Monitor monitor;
