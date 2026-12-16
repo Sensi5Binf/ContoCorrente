@@ -1,4 +1,4 @@
- public class Main {
+ public class Main { 
     public static void main(String[] args) {
         //per creare i 2 conti con saldo di parternza da 1000
         ContoCorrente conto1 = new ContoCorrente(1000);
