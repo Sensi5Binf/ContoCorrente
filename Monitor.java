@@ -1,4 +1,4 @@
-public class Monitor {
+public class Monitor { 
     //per gestire il prelievo impenendo accessi contemporanei
     public synchronized void prelievo(ContoCorrente c, String nome, double importo) {
         c.prelievo(nome, importo);
