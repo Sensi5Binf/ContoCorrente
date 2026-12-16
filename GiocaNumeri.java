@@ -1,5 +1,5 @@
 //ho usato la classe GiocaNumeri per generare in modo randomico il numero dell'operazione che verrà eseguita e del saldo del conto
-import java.util.Random;
+import java.util.Random 
 
 public class GiocaNumeri {
     private Random r = new Random();
